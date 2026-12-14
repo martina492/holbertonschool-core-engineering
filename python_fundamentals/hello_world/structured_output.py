@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 language = "python"
 version=3
 pi_approx=3.14159
