@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-language = "python"
-version=3
-pi_approx=3.14159
-computation_valid= pi_approx > 3
+
+language = "Python"
+version = 3
+pi_approx = 3.14159
+computation_valid = pi_approx > 3
 
 print(f"Language: {language}")
 print(f"Language: {version}")
